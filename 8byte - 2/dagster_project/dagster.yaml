@@ -1,0 +1,3 @@
+# local ephemeral instance (fine for assignment/demo)
+telemetry:
+  enabled: false
